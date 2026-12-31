@@ -1,4 +1,4 @@
-# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.12.0.schema.json
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
 
 PackageIdentifier: AlexanderBarthel.LittleNavmap
 PackageVersion: 3.2.5
@@ -22,4 +22,4 @@ Installers:
   InstallerUrl: https://github.com/albar965/littlenavmap/releases/download/v3.2.5/LittleNavmap-win64-3.2.5-Install.exe
   InstallerSha256: F380D06CDCDFBA8D8EDA524500723329D19C041BFD543582FA6EBBB5ECF39344
 ManifestType: installer
-ManifestVersion: 1.12.0
+ManifestVersion: 1.28.0
