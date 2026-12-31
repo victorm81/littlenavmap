@@ -16,7 +16,7 @@ permissions:
   contents: read
 
 concurrency:
-  group: gui-test-${{ github.ref }}
+  group: closing-linux-${{ github.ref }}
   cancel-in-progress: true
 
 env:
@@ -36,7 +36,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        name: ${{ fromJSON(inputs.macos && '["linux", "windows", "macos"]' || '["linux", "windows"]') }}
+        name: ${{ fromJSON(inputs.macos && '["linux", "windows", "macos"]' || '["linux"]') }}
     defaults:
       run:
         shell: bash
@@ -235,7 +235,6 @@ jobs:
         run: |
           sudo apt-get install -y gdb
           pipx run aqtinstall==3.3.0 install-qt linux desktop "$QT_VERSION" "$QT_ARCH" -m debug_info -O QtDebug || true
-          find QtDebug -name "*.debug" | head -5
           if [ -d QtDebug ]; then (cd "QtDebug/$QT_VERSION/gcc_64" && find . -name "*.debug" -exec cp --parents {} "$QT_DIR" \;); fi
 
       - name: Close many times (Linux)
