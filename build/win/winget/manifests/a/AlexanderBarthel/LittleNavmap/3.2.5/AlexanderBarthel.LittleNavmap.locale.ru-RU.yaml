@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.locale.1.12.0.schema.json
+
+PackageIdentifier: AlexanderBarthel.LittleNavmap
+PackageVersion: 3.2.5
+PackageLocale: ru-RU
+ShortDescription: Бесплатная программа для планирования полётов и навигации в авиасимуляторах, с картой и поиском аэропортов.
+Description: |-
+  Little Navmap – бесплатная программа для авиасимуляторов Microsoft Flight Simulator, Flight Simulator X, Prepar3D и X-Plane. Она помогает составить план полёта, показывает воздушное судно на карте, ищет аэропорты и выводит сведения о них.
+ManifestType: locale
+ManifestVersion: 1.12.0

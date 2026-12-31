@@ -1,0 +1,33 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.12.0.schema.json
+
+PackageIdentifier: AlexanderBarthel.LittleNavmap
+PackageVersion: 3.2.5
+PackageLocale: en-US
+Publisher: Alexander Barthel
+PublisherUrl: https://www.littlenavmap.org/
+PublisherSupportUrl: https://github.com/albar965/littlenavmap/issues
+PackageName: Little Navmap
+PackageUrl: https://github.com/albar965/littlenavmap
+License: GPL-3.0-or-later
+LicenseUrl: https://github.com/albar965/littlenavmap/blob/v3.2.5/LICENSE.txt
+ShortDescription: Free flight planner, navigation tool, moving map, airport search and airport information system for flight simulators.
+Description: |-
+  Little Navmap is a free flight planner, navigation tool, moving map, airport search and airport information system for Microsoft Flight Simulator, Flight Simulator X, Prepar3D and X-Plane.
+Moniker: littlenavmap
+Tags:
+- flight
+- flightplan
+- flightplanner
+- fsx
+- map
+- msfs
+- navigation
+- prepar3d
+- simulator
+- x-plane
+ReleaseNotesUrl: https://github.com/albar965/littlenavmap/releases/tag/v3.2.5
+Documentations:
+- DocumentLabel: User Manual
+  DocumentUrl: https://www.littlenavmap.org/manuals/littlenavmap/release/3.2/en/index.html
+ManifestType: defaultLocale
+ManifestVersion: 1.12.0
